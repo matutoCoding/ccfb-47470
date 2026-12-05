@@ -1,0 +1,25 @@
+{
+  "name": "stage-wire-flying-safety",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "浏览器内的舞台威亚飞行编排与安全校核系统 (TypeScript + three.js)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "verify": "tsx scripts/verify.ts",
+    "smoke": "node scripts/smoke-browser.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/three": "0.187.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}
